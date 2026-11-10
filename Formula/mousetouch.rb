@@ -3,16 +3,16 @@
 class Mousetouch < Formula
   desc "Apple Magic Mouse multitouch gestures for Linux/Wayland"
   homepage "https://github.com/Devace-93/mousetouch"
-  version "0.1.15"
+  version "0.1.16"
   license "MIT"
 
   on_intel do
-    url "https://github.com/Devace-93/mousetouch/releases/download/v0.1.15/mousetouch-v0.1.15-x86_64-linux.tar.gz"
-    sha256 "c1b6d29badac316c004d7d3cf3d5ca82fb38977ffb4f55bb693ffc18b2487914"
+    url "https://github.com/Devace-93/mousetouch/releases/download/v0.1.16/mousetouch-v0.1.16-x86_64-linux.tar.gz"
+    sha256 "e22382e16177de52c1e13fb6b2cafec8d39ea05f74c6145045944bd4515b886c"
   end
   on_arm do
-    url "https://github.com/Devace-93/mousetouch/releases/download/v0.1.15/mousetouch-v0.1.15-aarch64-linux.tar.gz"
-    sha256 "f7be77fe74cb3d149b4a0d124f21c2cce39cd269974cf5e35398f24f816f02a8"
+    url "https://github.com/Devace-93/mousetouch/releases/download/v0.1.16/mousetouch-v0.1.16-aarch64-linux.tar.gz"
+    sha256 "418611cd92ab62809b067dbf2a94a3ff3a70c6b59a46631d6eed1b2d7f61bf36"
   end
 
   depends_on :linux
